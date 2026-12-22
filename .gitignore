@@ -1,0 +1,22 @@
+# Build outputs
+out/
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.idb
+
+# Personal HWID seed (never commit — each user has their own)
+profile.txt
+
+# Logs
+*.log
+
+# Editor / OS
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
